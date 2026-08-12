@@ -1,0 +1,17 @@
+git init
+git add README.md
+git commit -m "docs: cria README do projeto"
+git add requirements.txt
+git commit -m "chore: adiciona dependencias do projeto"
+git add app.py
+git commit -m "feat: cria estrutura inicial do aplicativo"
+git add app.py
+git commit -m "feat: adiciona consulta de Pokemon pela API"
+git add app.py
+git commit -m "feat: organiza dados retornados pela API"
+git add app.py
+git commit -m "feat: adiciona interface com Streamlit"
+git add app.py
+git commit -m "fix: adiciona tratamento de erros da API"
+
+Depois conecte ao seu repositório:
